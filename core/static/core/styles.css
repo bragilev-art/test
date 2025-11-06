@@ -1,0 +1,198 @@
+:root {
+    --bg-color: #e0e5ec;
+    --text-color: #2d3142;
+    --accent: #5c7cfa;
+    --shadow-dark: rgba(163, 177, 198, 0.6);
+    --shadow-light: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--bg-color);
+    color: var(--text-color);
+    padding: 2rem;
+}
+
+header.header,
+footer.footer,
+main .neo-card {
+    width: min(720px, 100%);
+}
+
+.header,
+.footer {
+    width: min(720px, 100%);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1.25rem 2rem;
+}
+
+.footer {
+    width: min(720px, 100%);
+
+    margin-top: auto;
+    font-size: 0.875rem;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.neo-card {
+    background: var(--bg-color);
+    border-radius: 1.5rem;
+    box-shadow: -15px -15px 30px var(--shadow-light),
+                15px 15px 30px var(--shadow-dark);
+    padding: 2rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: -20px -20px 40px var(--shadow-light),
+                20px 20px 40px var(--shadow-dark);
+}
+
+.neo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group input {
+    border: none;
+    outline: none;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    background: var(--bg-color);
+    box-shadow: inset -8px -8px 16px var(--shadow-light),
+                inset 8px 8px 16px var(--shadow-dark);
+    color: inherit;
+}
+
+.form-group input:focus {
+    box-shadow: inset -6px -6px 12px var(--shadow-light),
+                inset 6px 6px 12px var(--shadow-dark),
+                0 0 0 2px rgba(92, 124, 250, 0.3);
+}
+
+.neo-button {
+    display: inline-block;
+    background: var(--bg-color);
+    color: var(--accent);
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: -8px -8px 16px var(--shadow-light),
+                8px 8px 16px var(--shadow-dark);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neo-button:hover {
+    transform: translateY(-2px);
+    box-shadow: -10px -10px 20px var(--shadow-light),
+                10px 10px 20px var(--shadow-dark);
+}
+
+.neo-button:active {
+    box-shadow: inset -6px -6px 12px var(--shadow-light),
+                inset 6px 6px 12px var(--shadow-dark);
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.form-footer {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.help-text {
+    font-size: 0.75rem;
+    color: rgba(45, 49, 66, 0.7);
+}
+
+.error {
+    color: #d64550;
+    font-size: 0.875rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    .neo-card {
+        padding: 1.5rem;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        gap: 0.75rem;
+    }
+}
+
+.messages {
+    width: min(720px, 100%);
+    margin-bottom: 1.5rem;
+}
+
+.message {
+    margin-bottom: 1rem;
+    padding: 1rem 1.25rem;
+}
+
+.message.success {
+    color: #2f9e44;
+}
+
+.message.error {
+    color: #d64550;
+}
