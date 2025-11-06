@@ -1,0 +1,12 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Dashboard · Neo Auth{% endblock %}
+
+{% block content %}
+<h2>Welcome, {{ user.username|default:'friend' }}!</h2>
+<p>Your account is ready to explore this neomorphic interface.</p>
+<div class="button-row">
+    <a class="neo-button" href="https://docs.djangoproject.com/en/stable/" target="_blank" rel="noopener">Django Docs</a>
+    <a class="neo-button" href="{% url 'logout' %}">Sign out</a>
+</div>
+{% endblock %}
